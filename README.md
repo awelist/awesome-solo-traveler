@@ -100,6 +100,7 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Nomad List](https://nomadlist.com/) – Best cities for remote work.
 - [Remote Year](https://www.remoteyear.com/) – Travel programs for remote workers.
 - [Digital Nomads Network](https://www.digitalnomadsnetwork.org/) – Resources and community for solo travelers working remotely.
+- [IMBA Wallet](https://imbawallet.com/) - Instant 150+ country Travel eSIMs (QR activation before departure) and Apple Pay/Google Pay virtual Visa/Mastercard cards funded with USDT, TON, or BTC via web and Telegram (`@imbawallet_bot`).
 
 ## Solo Travel Inspiration
 
