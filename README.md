@@ -34,6 +34,7 @@ Solo travel offers freedom, self-discovery, and the chance to explore the world 
 - [Adventurous Kate](https://www.adventurouskate.com/) – Solo female travel blog with honest tips and stories.
 - [The Blonde Abroad](https://www.theblondeabroad.com/) – Solo female travel guides and photography.
 - [Nomadic Matt – Solo Travel](https://www.nomadicmatt.com/travel-blogs/category/solo-travel/) – Budget solo travel tips from an experienced globetrotter.
+- [Ancient Paths Guide](https://ancientpathsguide.com/) – Deep travel on old roads rather than destinations: ten routes across five continents, 91 places, and what is still standing at each station.
 
 ## Communities & Forums
 
